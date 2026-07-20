@@ -1,0 +1,14 @@
+docs/static/generated/rest_v1_dispatcher.yml
+  h_8c0ffb5cf0720e 833-850,2609-2615,2766-2775,2916-2928
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.34-trip",
+  "base_commit_sha": "a918ee974d4496c03a59afa0aa85beda2b762ecc",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
