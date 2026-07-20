@@ -1,0 +1,14 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/io/network/partition/listener/BacklogEventListener.java
+  h_8c0ffb5cf0720e 19,21-22,24-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.34-trip",
+  "base_commit_sha": "a64545bc9b30a94a86c7d778c496b7539dbd4adf",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
