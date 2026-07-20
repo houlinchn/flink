@@ -1,0 +1,16 @@
+flink-runtime-web/web-dashboard/src/app/pages/job/rescales/job-rescales.component.html
+  h_8c0ffb5cf0720e 26-36,41-43,47-48,52-53,57-58,62-66,99-102,131,155-161,195-198,203,240-242,249-263,267-272,276-296,300-308,312-313,317-318,322-323,327-328,332-356,361,456-461
+flink-runtime-web/web-dashboard/src/app/pages/job/rescales/job-rescales.component.less
+  h_8c0ffb5cf0720e 25-33,39-63,75-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.34-trip",
+  "base_commit_sha": "ec381dd5b057013057a01d70d6a8ed8e2e2ec2fd",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

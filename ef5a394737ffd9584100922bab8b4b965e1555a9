@@ -1,0 +1,18 @@
+flink-runtime-web/web-dashboard/src/app/services/job.service.ts
+  h_8c0ffb5cf0720e 29-31,184-195
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/plan/rules/logical/SplitPythonConditionFromJoinRule.scala
+  h_8c0ffb5cf0720e 20-22,24-32,38-106
+flink-runtime/src/main/java/org/apache/flink/runtime/io/network/partition/listener/BacklogEventListener.java
+  h_8c0ffb5cf0720e 19,21-74,76-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.34-trip",
+  "base_commit_sha": "ef5a394737ffd9584100922bab8b4b965e1555a9",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

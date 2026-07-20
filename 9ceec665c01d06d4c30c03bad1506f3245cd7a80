@@ -1,0 +1,16 @@
+flink-runtime-web/src/test/resources/rest_api_v1.snapshot
+  h_8c0ffb5cf0720e 173-221,2837-3154,3158-3197,3201-3218
+docs/layouts/shortcodes/generated/rest_v1_dispatcher.html
+  h_8c0ffb5cf0720e 3179-3557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.34-trip",
+  "base_commit_sha": "9ceec665c01d06d4c30c03bad1506f3245cd7a80",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
