@@ -1,0 +1,16 @@
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/timeline/RescaleTimelineITCase.java
+  h_8c0ffb5cf0720e 68,76-77
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  h_8c0ffb5cf0720e 118-123,158,171-172,464-465,559-564,749-751,1150,1159-1177,1337-1345,1366-1367,1396-1426,1436-1443,1482-1487,1754-1756,1776
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.34-trip",
+  "base_commit_sha": "fb7b3e88db7aa9cb2c7ffa992be489407922fc61",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
