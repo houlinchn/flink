@@ -1,0 +1,19 @@
+flink-dist/src/main/flink-bin/bin/config.sh
+  s_17202c74267883::t_6ae47ccc975290 291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.35-trip",
+  "base_commit_sha": "17515cc8ec9f8a09ae2acda3ed963eb8ca06ae03",
+  "prompts": {},
+  "sessions": {
+    "s_17202c74267883": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f8422-d254-7313-88ad-401ead5e3553",
+        "model": "gpt-5.5-2026-04-24"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
