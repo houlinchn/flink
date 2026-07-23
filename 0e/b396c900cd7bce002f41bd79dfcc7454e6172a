@@ -1,0 +1,14 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  h_8c0ffb5cf0720e 454,1292
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.35-trip",
+  "base_commit_sha": "0eb396c900cd7bce002f41bd79dfcc7454e6172a",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

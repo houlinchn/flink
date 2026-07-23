@@ -1,0 +1,14 @@
+flink-runtime-web/web-dashboard/src/app/pages/job/rescales/job-rescales.component.less
+  h_8c0ffb5cf0720e 38-64,75-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.35-trip",
+  "base_commit_sha": "c7d2a658ed2746ac241410dc1ae09d0c3e246fa4",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

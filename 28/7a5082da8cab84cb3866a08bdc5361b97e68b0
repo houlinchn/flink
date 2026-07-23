@@ -1,0 +1,22 @@
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/ExecutingTest.java
+  ai_agent 559,720-722,900,902-904,916-917,920
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/Executing.java
+  ai_agent 185
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/DefaultStateTransitionManagerTest.java
+  ai_agent 540
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/timeline/RescaleTimelineITCase.java
+  h_8c0ffb5cf0720e 68,76-77
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  h_8c0ffb5cf0720e 462,1335-1344,1365-1366,1395-1425,1427,1435-1442,1481-1486,1753-1755,1775
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.35-trip",
+  "base_commit_sha": "287a5082da8cab84cb3866a08bdc5361b97e68b0",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

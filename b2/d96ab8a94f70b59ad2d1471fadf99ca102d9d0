@@ -1,0 +1,40 @@
+flink-core/src/main/java/org/apache/flink/configuration/JobManagerOptions.java
+  ai_agent 836-853
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/DefaultStateTransitionManager.java
+  ai_agent 167-181,380,389,447
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/ExecutingTest.java
+  ai_agent 1123,1285-1287,1472,1474-1476,1488-1489,1492,1604-1609
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/Executing.java
+  ai_agent 292,510,522-523,533,550-551
+docs/layouts/shortcodes/generated/job_manager_configuration.html
+  ai_agent 54-58
+flink-runtime/src/main/java/org/apache/flink/runtime/checkpoint/CheckpointCoordinator.java
+  ai_agent 65,2002-2020
+docs/layouts/shortcodes/generated/all_jobmanager_section.html
+  ai_agent 172
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/StateTransitionManager.java
+  ai_agent 92-98
+flink-runtime-web/web-dashboard/src/app/interfaces/public-api.ts
+  h_8c0ffb5cf0720e 8
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/DefaultStateTransitionManagerTest.java
+  ai_agent 606,772-775
+flink-tests/src/test/java/org/apache/flink/test/scheduling/ActiveCheckpointToRescaleITCase.java
+  ai_agent 1-198
+flink-runtime/src/test/java/org/apache/flink/runtime/checkpoint/CheckpointCoordinatorTestingUtils.java
+  ai_agent 66,795-796,876-880,910
+docs/layouts/shortcodes/generated/expert_scheduling_section.html
+  ai_agent 108-112
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  h_8c0ffb5cf0720e 470,1343-1352,1373-1374,1403-1433,1435,1443-1450,1489-1494,1761-1763,1783
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.35-trip",
+  "base_commit_sha": "b2d96ab8a94f70b59ad2d1471fadf99ca102d9d0",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

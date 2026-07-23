@@ -1,0 +1,16 @@
+flink-runtime-web/src/test/resources/rest_api_v1.snapshot
+  h_8c0ffb5cf0720e 2787,2790-2797,2802-2808,2810,2813-2816,2818-2824,2826-2836,2838,2840,2847-2849,2878-2880,2882,2884,2886,2888-2889,2891-2900,2903-2914,2920,2933-2935
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  h_8c0ffb5cf0720e 431,1265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.35-trip",
+  "base_commit_sha": "da26932be323570fd4d3fabf70f26de239f07e88",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
