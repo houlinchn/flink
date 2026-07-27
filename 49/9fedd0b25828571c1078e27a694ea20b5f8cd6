@@ -1,0 +1,14 @@
+flink-runtime-web/src/test/java/org/apache/flink/runtime/webmonitor/ManualFlinkWebUi.java
+  h_8c0ffb5cf0720e 55-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.38-trip",
+  "base_commit_sha": "499fedd0b25828571c1078e27a694ea20b5f8cd6",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
