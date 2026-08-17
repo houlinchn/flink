@@ -1,0 +1,14 @@
+flink-yarn/src/main/java/org/apache/flink/yarn/Utils.java
+  h_8c0ffb5cf0720e 457,463-465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "2ddbe9e74905d8dcdd40076b33d1cbbd5b6599b4",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
