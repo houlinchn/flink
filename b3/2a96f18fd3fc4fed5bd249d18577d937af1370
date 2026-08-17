@@ -1,0 +1,42 @@
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemConnectorOptions.java
+  s_170227ce95f378::t_141a1350ce090c 124-149
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemTableFactory.java
+  s_170227ce95f378::t_d5b9f79dc1619d 166-192
+  s_170227ce95f378::t_d39fabd726798a 131
+  s_170227ce95f378::t_3cc9a1f7758bcd 150-151
+  s_170227ce95f378::t_39bc859856d7af 85
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemTableSink.java
+  s_170227ce95f378::t_5126f9c917f8f8 232
+  s_170227ce95f378::t_f35ed71a51f96d 173-181
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/PartitionPathStrategy.java
+  s_170227ce95f378::t_032ac433e02b50 22,26,28-30
+  s_170227ce95f378::t_edbd8bdb02f02a 65-66,69-103,107-115
+  s_170227ce95f378::t_869c6e10fad042 67-68,104-106
+flink-connectors/flink-connector-files/src/test/java/org/apache/flink/connector/file/table/FileSystemTableFactoryFlatKeysTest.java
+  s_170227ce95f378::t_f5d07b7869891f 103-108
+  s_170227ce95f378::t_4904de51e3737e 95,100-102
+  s_170227ce95f378::t_c0e523045ab615 40
+  s_170227ce95f378::t_0f9efed114cce8 1-39,41-94,96-99,109-110
+flink-connectors/flink-connector-files/CONTEXT.md
+  s_170227ce95f378::t_11fe9ed5be9195 64
+flink-connectors/flink-connector-files/src/test/java/org/apache/flink/connector/file/table/PartitionPathStrategyTest.java
+  s_170227ce95f378::t_5ad0aae3fe272e 92-93
+  s_170227ce95f378::t_39fdc21d02b89a 25-26
+  s_170227ce95f378::t_332bdd531e0cda 72-91,94-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "b32a96f18fd3fc4fed5bd249d18577d937af1370",
+  "prompts": {},
+  "sessions": {
+    "s_170227ce95f378": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6dffe403-077b-404a-b732-77002d7efe24",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
