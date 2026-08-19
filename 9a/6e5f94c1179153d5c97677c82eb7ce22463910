@@ -1,0 +1,71 @@
+flink-connectors/flink-connector-files/src/test/java/org/apache/flink/connector/file/table/FileSystemTableFactoryFlatKeysTest.java
+  s_170227ce95f378::t_0f9efed114cce8 1-39,41-94,96-99,109-110
+  s_170227ce95f378::t_c0e523045ab615 40
+  s_170227ce95f378::t_4904de51e3737e 95,100-102
+  s_170227ce95f378::t_f5d07b7869891f 103-108
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/PartitionCommitPredicate.java
+  s_170227ce95f378::t_b7097a4e00f16d 24
+  s_170227ce95f378::t_f3d3ff4f656736 81-85
+  s_170227ce95f378::t_081ae70d8df29a 86-90,99-106,111
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/PartitionCommitter.java
+  s_170227ce95f378::t_d08f092242023f 29
+  s_170227ce95f378::t_0233a7dbcd8f61 77-78
+  s_170227ce95f378::t_08640b3b699cbf 98-115,119
+  s_170227ce95f378::t_83ae084a304ce1 187,192
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemTableFactory.java
+  s_170227ce95f378::t_39bc859856d7af 85
+  s_170227ce95f378::t_d39fabd726798a 131
+  s_170227ce95f378::t_3cc9a1f7758bcd 150-151
+  s_170227ce95f378::t_d5b9f79dc1619d 166-192
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemConnectorOptions.java
+  s_170227ce95f378::t_141a1350ce090c 124-149
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/PartitionTimeCommitPredicate.java
+  s_170227ce95f378::t_3dc90ba50ccc03 23,28
+  s_170227ce95f378::t_9ccbc4cf07a007 48,55-62,64
+  s_170227ce95f378::t_64427d002c3975 81-85
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/StreamingFileWriter.java
+  s_170227ce95f378::t_86b82bbc09bef3 23
+  s_170227ce95f378::t_a8135844798b3a 49
+  s_170227ce95f378::t_1113a18f273f9b 66-81,85
+  s_170227ce95f378::t_139f59879b203c 92-93
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/PartitionPathStrategy.java
+  s_170227ce95f378::t_3bdfc8340ee87b 1-21,23-25,27,31-51,116
+  s_170227ce95f378::t_032ac433e02b50 22,28-30
+  s_170227ce95f378::t_06b4ec50f13d8f 26
+  s_170227ce95f378::t_dcc473cce3a010 52-66,80-84
+  s_170227ce95f378::t_869c6e10fad042 67-68,104-106
+  s_170227ce95f378::t_edbd8bdb02f02a 69-79,85-103,107-115
+  s_170227ce95f378::t_ac11ed13068a15 126-184
+flink-connectors/flink-connector-files/src/test/java/org/apache/flink/connector/file/table/PartitionPathStrategyTest.java
+  s_170227ce95f378::t_96eb342cb793f8 1-24,27-67,69-71,132
+  s_170227ce95f378::t_39fdc21d02b89a 25-26
+  s_170227ce95f378::t_1fdaa0e4b7db3c 68
+  s_170227ce95f378::t_332bdd531e0cda 72-91,94-131
+  s_170227ce95f378::t_5ad0aae3fe272e 92-93
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/StreamingSink.java
+  s_170227ce95f378::t_74ea8eafc84a4b 26
+  s_170227ce95f378::t_71331cfaca0b01 74-97,99-100
+  s_170227ce95f378::t_0a6202eb08e6b4 187-208,213-219
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemTableSink.java
+  s_170227ce95f378::t_f35ed71a51f96d 173-181
+  s_170227ce95f378::t_5126f9c917f8f8 232
+  s_170227ce95f378::t_46b5c9fb6e6cbf 310-311
+  s_170227ce95f378::t_cf74c72e953473 320
+  s_170227ce95f378::t_ee6926d2a9861f 555,558-562,564,570
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "9a6e5f94c1179153d5c97677c82eb7ce22463910",
+  "prompts": {},
+  "sessions": {
+    "s_170227ce95f378": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6dffe403-077b-404a-b732-77002d7efe24",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
