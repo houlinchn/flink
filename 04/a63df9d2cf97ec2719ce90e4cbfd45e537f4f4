@@ -1,0 +1,27 @@
+docs/layouts/shortcodes/generated/yarn_config_configuration.html
+  s_1df6c30e2916b8::t_d8d25ba236303e 198-202
+flink-yarn/src/main/java/org/apache/flink/yarn/configuration/YarnConfigOptions.java
+  s_1df6c30e2916b8::t_d72bd0574f1730 472
+  s_1df6c30e2916b8::t_7cb132606f9e81 285-296
+flink-yarn/src/test/java/org/apache/flink/yarn/UtilsTest.java
+  s_1df6c30e2916b8::t_65004c7e67aae1 33,35-36,95-140,142-193
+flink-yarn/src/main/java/org/apache/flink/yarn/Utils.java
+  s_1df6c30e2916b8::t_d72bd0574f1730 374
+  s_1df6c30e2916b8::t_7cb132606f9e81 169-200,202-207,406-409,426-434
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "04a63df9d2cf97ec2719ce90e4cbfd45e537f4f4",
+  "prompts": {},
+  "sessions": {
+    "s_1df6c30e2916b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a036e3-541a-7750-8e65-45a2023c8038",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
