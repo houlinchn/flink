@@ -1,0 +1,46 @@
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/StreamingFileWriter.java
+  s_170227ce95f378::t_139f59879b203c 92-93
+  s_170227ce95f378::t_86b82bbc09bef3 23
+  s_170227ce95f378::t_a8135844798b3a 49
+  s_170227ce95f378::t_1113a18f273f9b 66-81,85
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/PartitionTimeCommitPredicate.java
+  s_170227ce95f378::t_9ccbc4cf07a007 48,55-62,64
+  s_170227ce95f378::t_3dc90ba50ccc03 23,28
+  s_170227ce95f378::t_64427d002c3975 81-85
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/PartitionCommitter.java
+  s_170227ce95f378::t_0233a7dbcd8f61 77-78
+  s_170227ce95f378::t_83ae084a304ce1 187,192
+  s_170227ce95f378::t_d08f092242023f 29
+  s_170227ce95f378::t_08640b3b699cbf 98-115,119
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/PartitionPathStrategy.java
+  s_170227ce95f378::t_ac11ed13068a15 126-184
+  s_170227ce95f378::t_dcc473cce3a010 52-66,80-84
+  s_170227ce95f378::t_06b4ec50f13d8f 26
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/StreamingSink.java
+  s_170227ce95f378::t_74ea8eafc84a4b 26
+  s_170227ce95f378::t_71331cfaca0b01 74-97,99-100
+  s_170227ce95f378::t_0a6202eb08e6b4 187-208,213-219
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemTableSink.java
+  s_170227ce95f378::t_46b5c9fb6e6cbf 310-311
+  s_170227ce95f378::t_cf74c72e953473 320
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/stream/PartitionCommitPredicate.java
+  s_170227ce95f378::t_b7097a4e00f16d 24
+  s_170227ce95f378::t_f3d3ff4f656736 81-85
+  s_170227ce95f378::t_081ae70d8df29a 86-90,99-106,111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "f6e97055ed49d997c814c983fc98f1cad9f79fb5",
+  "prompts": {},
+  "sessions": {
+    "s_170227ce95f378": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6dffe403-077b-404a-b732-77002d7efe24",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/PartitionPathStrategy.java
+  s_170227ce95f378::t_3bdfc8340ee87b 1-60
+flink-connectors/flink-connector-files/src/test/java/org/apache/flink/connector/file/table/PartitionPathStrategyTest.java
+  s_170227ce95f378::t_96eb342cb793f8 1-65,67-70
+  s_170227ce95f378::t_1fdaa0e4b7db3c 66
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemTableSink.java
+  s_170227ce95f378::t_ee6926d2a9861f 546,549-553,555,561
+flink-connectors/flink-connector-files/docs/adr/0001-flat-keys-partition-path.md
+  s_170227ce95f378::t_4f9685a49477d9 1-36
+flink-connectors/flink-connector-files/CONTEXT.md
+  s_170227ce95f378::t_fc7f5a15630c57 1-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "f0ded68dfaac4c98cf669b0d2328406dc5edff25",
+  "prompts": {},
+  "sessions": {
+    "s_170227ce95f378": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6dffe403-077b-404a-b732-77002d7efe24",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
