@@ -1,0 +1,27 @@
+flink-formats/flink-sql-hermes/pom.xml
+  s_ff0b7e04d06d96::t_50bee20fe04d7f 92-109
+  s_ff0b7e04d06d96::t_f96ec85fe1d3d8 149-157
+tools/maven/suppressions.xml
+  s_ff0b7e04d06d96::t_65d82165274724 59
+flink-formats/flink-hermes/pom.xml
+  s_ff0b7e04d06d96::t_163f4d34e6d029 119-221
+  s_ff0b7e04d06d96::t_5056aa0f42b3c4 36-60
+flink-formats/flink-hermes/src/main/resources/META-INF/services/org.apache.flink.table.factories.Factory
+  s_ff0b7e04d06d96::t_b9fb2c549964d0 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "a5858a92b4b3765b794cb5aa8e04c1c7bd1c9e11",
+  "prompts": {},
+  "sessions": {
+    "s_ff0b7e04d06d96": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ff19caedbffeKjnL3GMQjgVxEA",
+        "model": "claude-opus-5"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    }
+  }
+}
