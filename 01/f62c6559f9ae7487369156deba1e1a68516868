@@ -1,0 +1,20 @@
+flink-formats/flink-triplog/pom.xml
+  s_ff0b7e04d06d96::t_e3019aeef60997 191-192
+  s_ff0b7e04d06d96::t_80a4798ee02be7 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "01f62c6559f9ae7487369156deba1e1a68516868",
+  "prompts": {},
+  "sessions": {
+    "s_ff0b7e04d06d96": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ff19caedbffeKjnL3GMQjgVxEA",
+        "model": "claude-opus-5"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    }
+  }
+}
