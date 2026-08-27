@@ -1,0 +1,16 @@
+flink-yarn/src/test/java/org/apache/flink/yarn/UtilsTest.java
+  s_1df6c30e2916b8::t_65004c7e67aae1 26,28-29,69-167
+docs/layouts/shortcodes/generated/yarn_config_configuration.html
+  s_1df6c30e2916b8::t_d8d25ba236303e 180-184
+flink-yarn/src/main/java/org/apache/flink/yarn/configuration/YarnConfigOptions.java
+  s_1df6c30e2916b8::t_7cb132606f9e81 252-263
+flink-yarn/src/main/java/org/apache/flink/yarn/Utils.java
+  h_8c0ffb5cf0720e 174
+  s_1df6c30e2916b8::t_7cb132606f9e81 156-173,175-195,394-397,414-422
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "27e624223a5f7f5b21d30dcbcf10f198f15c6df2",
+  "prompts": {}
+}

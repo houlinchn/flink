@@ -1,0 +1,22 @@
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/catalog/FunctionCatalog.java
+  s_d3aa930ec68528::t_3b716b8e67b5db 666-682,686-689,702-706
+  s_d3aa930ec68528::t_7c0a9941bbd23d 683-685
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/module/ModuleManager.java
+  s_d3aa930ec68528::t_095e74ed55e0c3 218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "72e2791962f43eed0234a09ea8586e7cc962d1a0",
+  "prompts": {},
+  "sessions": {
+    "s_d3aa930ec68528": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8f68cbc7-f870-4fcf-8beb-f2c283993fa0",
+        "model": "arn:aws:bedrock:us-west-2:296122126678:application-inference-profile/uxc50ltr1528"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
