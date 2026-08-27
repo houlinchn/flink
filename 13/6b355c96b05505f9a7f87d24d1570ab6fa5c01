@@ -1,0 +1,18 @@
+flink-formats/flink-triplog/pom.xml
+  s_ff0b7e04d06d96::t_80a4798ee02be7 42
+  s_729d12b5eba41a::t_4a39a19b6a914c 164-172,194-196,209-216
+  s_729d12b5eba41a::t_eec4fc723c1c51 185-188,198-208
+  s_729d12b5eba41a::t_1179c15fcfa774 124-151,161-162
+  s_ff0b7e04d06d96::t_7bb4c7cb3cc0f1 36-41,43-61
+  s_729d12b5eba41a::t_e0337fc69e1643 178-184
+  s_ff0b7e04d06d96::t_ded4277da60678 123,152-160
+  s_ff0b7e04d06d96::t_e3019aeef60997 192-193
+  s_ff0b7e04d06d96::t_13d4cef57446f4 173-177
+  s_ff0b7e04d06d96::t_fc2b5298a08236 189-191,197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "136b355c96b05505f9a7f87d24d1570ab6fa5c01",
+  "prompts": {}
+}
