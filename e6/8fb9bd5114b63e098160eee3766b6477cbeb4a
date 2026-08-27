@@ -1,0 +1,95 @@
+flink-formats/flink-sql-triplog/pom.xml
+  s_ff0b7e04d06d96::t_dbad8534c393b9 38-41
+  s_729d12b5eba41a::t_19c4002627f386 76-81,96,103-107
+  s_729d12b5eba41a::t_b54b06dde0e444 1-37,42-57,61-75,82-95,102,108-143,166-170,190-199
+  s_ff0b7e04d06d96::t_ba6118c1e26889 144-165
+  s_ff0b7e04d06d96::t_8889ea9f035cde 97-101
+  s_ff0b7e04d06d96::t_9b8fca7db6cc22 171-189
+  s_729d12b5eba41a::t_2ca1b57d67790a 58-60
+flink-formats/flink-triplog/pom.xml
+  s_ff0b7e04d06d96::t_ded4277da60678 122,151-159
+  s_ff0b7e04d06d96::t_fc2b5298a08236 188-193,197
+  s_729d12b5eba41a::t_4a39a19b6a914c 163-171,194-196,209-216
+  s_ff0b7e04d06d96::t_7bb4c7cb3cc0f1 36-60
+  s_729d12b5eba41a::t_e0337fc69e1643 177-183
+  s_ff0b7e04d06d96::t_13d4cef57446f4 172-176
+  s_729d12b5eba41a::t_eec4fc723c1c51 184-187,198-208
+  s_729d12b5eba41a::t_1179c15fcfa774 123-150,160-161
+flink-formats/flink-triplog/src/main/java/org/apache/flink/formats/triplog/hermes/HermesReadableMetadata.java
+  s_729d12b5eba41a::t_37c88e85ca7d25 1-61
+tools/maven/suppressions.xml
+  s_729d12b5eba41a::t_356da77bfcdea3 55-60
+flink-formats/flink-triplog/src/main/java/org/apache/flink/formats/triplog/hermes/HermesFormatOption.java
+  s_729d12b5eba41a::t_760b44ece7b65a 39-48
+  s_729d12b5eba41a::t_f197e18d024b5f 1-38,49-61
+flink-formats/flink-triplog/src/main/java/org/apache/flink/formats/triplog/hermes/protobuf/HermesPbFormatFactory.java
+  s_ff0b7e04d06d96::t_f31f2e9f14fa90 120-148
+  s_729d12b5eba41a::t_8267ab7a98e03f 39,45
+  s_729d12b5eba41a::t_7c4d8f2d012c41 197
+  s_ff0b7e04d06d96::t_38bd65c2c4c7cc 46
+  s_729d12b5eba41a::t_6ea23fd6ae1288 84,91-92,95-101,103,112-113
+  s_729d12b5eba41a::t_710eae16ef4f27 1-27,29-38,40-44,47-83,85-90,93-94,102,104-111,114-119,149-196,198-200
+  s_729d12b5eba41a::t_494d555f89c087 28
+flink-formats/flink-triplog/src/main/java/org/apache/flink/formats/triplog/hermes/protobuf/SqlHermesPbDeserializationSchema.java
+  s_729d12b5eba41a::t_d72a0ecbe6dbb3 158,165-171
+  s_729d12b5eba41a::t_21d4928ae06bd9 104-109
+  s_729d12b5eba41a::t_48d33b71776221 42,47
+  s_729d12b5eba41a::t_e97c67b1cf3bc2 287,339-354,356-359
+  s_729d12b5eba41a::t_df2680f850f6fc 28,31,36
+  s_729d12b5eba41a::t_655a5e394c5303 367
+  s_729d12b5eba41a::t_fd140f41c5e1d5 123-144
+  s_729d12b5eba41a::t_d0ac4f25d91357 289-336
+  s_729d12b5eba41a::t_c077feb6bd7923 1-25,27,29-30,32-35,37-41,43-46,48-80,88-103,110-122,145-157,159-164,173,179-182,184,188-204,237-286,288,337-338,355,360-366,368-410
+  s_729d12b5eba41a::t_c2f78204a21bb9 26
+  s_729d12b5eba41a::t_6c321fd582818e 81-87
+  s_729d12b5eba41a::t_80ae6692dc2b0e 172,174-178,183,185-187,205-236
+flink-formats/flink-triplog/src/test/java/org/apache/flink/formats/triplog/hermes/protobuf/SqlHermesPbDeserializationSchemaTest.java
+  s_729d12b5eba41a::t_4ccaaff1cd2fe1 28
+  s_729d12b5eba41a::t_d3b2dca00cf510 35
+  s_729d12b5eba41a::t_cb06a593e2587b 211-266
+  s_729d12b5eba41a::t_a1f8c45acd30d5 30
+  s_729d12b5eba41a::t_741d5d7abc7b21 1-27,29,31-34,36-54,56-64,82-210,267-293,295-297,299-302
+  s_729d12b5eba41a::t_02958afc718d2d 65-81
+  s_729d12b5eba41a::t_cebbf6fd768eb4 55
+  s_729d12b5eba41a::t_a77d0f4597f786 294,298
+flink-formats/flink-triplog/src/main/java/org/apache/flink/formats/triplog/hermes/protobuf/HermesPbOptions.java
+  s_729d12b5eba41a::t_fabe6b2821fa67 1-29,32-46,48-61
+  s_729d12b5eba41a::t_50f5704e1d8e6d 47
+  s_729d12b5eba41a::t_f026afaaa538f9 30-31
+flink-formats/flink-triplog/src/test/java/org/apache/flink/formats/triplog/hermes/protobuf/TripLogTestMessageBuilder.java
+  s_729d12b5eba41a::t_531453d93eac8b 55-59
+  s_729d12b5eba41a::t_6cf33a6b3a2515 159-176,185-186
+  s_729d12b5eba41a::t_13b715936ba82e 1-54,60-69,71-72,75-82,113-158,177-184,187-188
+  s_729d12b5eba41a::t_3e7a0000741167 70
+  s_729d12b5eba41a::t_daa0852e117c3f 84-111
+  s_729d12b5eba41a::t_1e924f2325f35c 73-74
+flink-formats/flink-triplog/src/test/java/org/apache/flink/formats/triplog/hermes/protobuf/SqlHermesPbTypeCoercionTest.java
+  s_729d12b5eba41a::t_8e731c9449c88e 103-106,115-125,128
+  s_729d12b5eba41a::t_a0d10b190ccf15 1-25,34,36,41-44,47,49-52,54-58,60-66,71,76,80-82,85-87,90-92,95-97,101-102,107,109,112-113,130-133,136-140,142-145,155-157,163-165,167-168,223-224,259-284
+  s_729d12b5eba41a::t_91e3e2eac4a088 26-33,35,37-40,45-46,48,53,59,67-70,72-75,77-79,83-84,88-89,93-94,98-100,108,110-111,114,134-135,141,146-154,158-162,166,169-222,225-258
+  s_729d12b5eba41a::t_d7ae25878903a3 126-127,129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "e68fb9bd5114b63e098160eee3766b6477cbeb4a",
+  "prompts": {},
+  "sessions": {
+    "s_729d12b5eba41a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ff1a6b9ebffeJ4onB2nfUbJjTQ",
+        "model": "claude-opus-5"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    },
+    "s_ff0b7e04d06d96": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ff19caedbffeKjnL3GMQjgVxEA",
+        "model": "claude-opus-5"
+      },
+      "human_author": null
+    }
+  }
+}
