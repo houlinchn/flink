@@ -1,0 +1,14 @@
+.gitlab-ci.yml
+  h_8c0ffb5cf0720e 33-36,38-39,41-42,44-49,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "0b8d8f867ddf35997a644aef0b677eb1fa8625d1",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
