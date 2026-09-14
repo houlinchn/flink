@@ -1,0 +1,50 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_1dce23f7622c73::t_56cdce5139dea2 255,1186,1208-1209
+  s_1dce23f7622c73::t_e94b76390b322a 1181
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManagerDefaultResourceAllocationStrategyITCase.java
+  s_1dce23f7622c73::t_cd8107557032dc 26,37,41,67-122,124-164
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/utils/TestingResourceManagerGateway.java
+  s_1dce23f7622c73::t_387d2610d157e9 270-271
+  s_1dce23f7622c73::t_89b52c6a4a992b 391-393
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveSchedulerTest.java
+  s_1dce23f7622c73::t_cd8107557032dc 1127-1128,1132-1145,1147-1150
+  h_8c0ffb5cf0720e 223
+  s_1dce23f7622c73::t_f9fdb8b7ceae8a 1130-1131,1146
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  s_1dce23f7622c73::t_f9fdb8b7ceae8a 1188-1189
+  s_1dce23f7622c73::t_50311078487ded 1190-1201
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/SchedulerNG.java
+  s_1dce23f7622c73::t_50311078487ded 242-245,248-253
+  s_1dce23f7622c73::t_f9fdb8b7ceae8a 246-247
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManagerGateway.java
+  s_1dce23f7622c73::t_809260cb055eed 174
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManager.java
+  s_1dce23f7622c73::t_8953672bf13c53 384-385
+  s_1dce23f7622c73::t_0564a5ab73bec7 323
+  s_1dce23f7622c73::t_50311078487ded 324,342,350
+  s_1dce23f7622c73::t_d4c0512b42d4b5 352-360
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  s_1dce23f7622c73::t_0929a0cc523ea0 260
+  s_1dce23f7622c73::t_50311078487ded 51,245,269-270
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "755fca13fb8ac2eb155efdcf15e58778586b3414",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  },
+  "sessions": {
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
