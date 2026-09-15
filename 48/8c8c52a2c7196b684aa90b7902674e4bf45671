@@ -1,0 +1,23 @@
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManagerDefaultResourceAllocationStrategyITCase.java
+  s_a2fcdeda734010::t_c72747114a0be4 176-205,216,218-247
+  s_a2fcdeda734010::t_864d97bab38d3d 207-215,217
+  s_a2fcdeda734010::t_a393f09a877ce5 206
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManager.java
+  s_a2fcdeda734010::t_c72747114a0be4 381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "488c8c52a2c7196b684aa90b7902674e4bf45671",
+  "prompts": {},
+  "sessions": {
+    "s_a2fcdeda734010": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09fb6-3f45-7871-95fe-fbaa7cc27c32",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
