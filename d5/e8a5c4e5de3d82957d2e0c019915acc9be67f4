@@ -1,0 +1,25 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  s_08cb00630bd688::t_c48a1e1111931a 1169,1259,1271
+  s_08cb00630bd688::t_1305116ac8846f 1228
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveSchedulerTest.java
+  s_08cb00630bd688::t_2ed9f4a01ff140 27,105-106,1210-1230,1243,1245-1259,1262-1265
+  s_08cb00630bd688::t_5cca29c07ab181 1231-1242,1244
+  s_08cb00630bd688::t_1305116ac8846f 1261
+  s_08cb00630bd688::t_e2c0fac263ff84 1260
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.49-trip",
+  "base_commit_sha": "d5e8a5c4e5de3d82957d2e0c019915acc9be67f4",
+  "prompts": {},
+  "sessions": {
+    "s_08cb00630bd688": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13516-b321-7140-b147-e45131c288a2",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
