@@ -1,0 +1,29 @@
+flink-runtime/src/test/java/org/apache/flink/runtime/dispatcher/DispatcherTest.java
+  s_948df9344773db::t_a324d41efd18e8 1965-1966,1969-1970,2000,2025-2026,2034-2046
+flink-runtime/src/main/java/org/apache/flink/runtime/dispatcher/Dispatcher.java
+  s_948df9344773db::t_287ca6c4acde97 1585-1587,1590-1634,1636-1637,1639,1677-1678
+flink-runtime/src/test/java/org/apache/flink/runtime/jobmaster/utils/TestingJobMasterGateway.java
+  s_948df9344773db::t_3e1f216cfbead0 209-210,324-326,367-368,613-615
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMasterGateway.java
+  s_948df9344773db::t_3e1f216cfbead0 336-341,346-347
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_948df9344773db::t_3e1f216cfbead0 1166-1169,1173-1177
+flink-runtime/src/test/java/org/apache/flink/runtime/jobmaster/utils/TestingJobMasterGatewayBuilder.java
+  s_948df9344773db::t_3e1f216cfbead0 194-196,440-446,497
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.49-trip",
+  "base_commit_sha": "fc7d818aa420b9f52694baadb1b8c983e9a3ea2b",
+  "prompts": {},
+  "sessions": {
+    "s_948df9344773db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e12-e5e5-7a22-b0ff-54390deaf488",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
