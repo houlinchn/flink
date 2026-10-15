@@ -1,0 +1,96 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/SlotManager.java
+  s_18e95ad2b698cc::t_6138d32e1886f7 100
+  s_1dce23f7622c73::t_0564a5ab73bec7 35,94-96
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManagerDefaultResourceAllocationStrategyITCase.java
+  s_1dce23f7622c73::t_cd8107557032dc 26,38,43,70-125,129-172,298-300
+  s_1dce23f7622c73::t_ed9f40d659d803 174,175-196,201-210,212-231,233,237-248,251-252,259-269,273-274,285-286,289-290,302
+  s_1dce23f7622c73::t_15dd79681c6ad1 126-128,211,234-236,294-296
+  s_1dce23f7622c73::t_3716bdf49099c6 197-200,232,249-250,253-258,270-272,275-284
+  s_1dce23f7622c73::t_f74059fd8b905b 287-288,291-293,297
+  s_18e95ad2b698cc::t_f17f70a5e6aae8 301
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/utils/TestingResourceManagerGateway.java
+  s_18e95ad2b698cc::t_6138d32e1886f7 284-285,429-431,150,152-153,291-292,298-299,301,305-306,435-437,439
+  s_1dce23f7622c73::t_89b52c6a4a992b 420-422,426,432
+  s_1dce23f7622c73::t_387d2610d157e9 142-149,151,288-290,294-297,300,302-304,427,434,440
+  s_1dce23f7622c73::t_0564a5ab73bec7 424-425
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  s_1dce23f7622c73::t_0929a0cc523ea0 272,42,51,137,139,142-144,253,273,276,279-280,282,285,287-288,292,298,334,336-341,343-345,357-359,365-366,369
+  s_18e95ad2b698cc::t_6138d32e1886f7 333,281,329,342,346,348,350-356,360-361,363
+  s_1dce23f7622c73::t_50311078487ded 53,257,302-303
+  s_1dce23f7622c73::t_df303569598c1c 138,291,304-309,311-328,349,364
+  s_1dce23f7622c73::t_a84d2b16a180b5 140,277-278,286,367
+  s_1dce23f7622c73::t_12d5d09cd14bf3 141,290,296,362,368
+  s_1dce23f7622c73::t_0564a5ab73bec7 252
+  s_1dce23f7622c73::t_67854d4cefad7a 274-275
+  s_1dce23f7622c73::t_56cdce5139dea2 370-371
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManagerGateway.java
+  s_1dce23f7622c73::t_809260cb055eed 181,176,178-179
+  s_18e95ad2b698cc::t_6138d32e1886f7 184,177
+  s_1dce23f7622c73::t_1df5b628f44c83 58
+  s_1dce23f7622c73::t_9737abef7ff957 175
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManager.java
+  s_1dce23f7622c73::t_8953672bf13c53 295-296,415-416,67,104,297,299,302-304,346,369-371,378-379,403,418-423,426-428,431-434,456-457,459,465-473,477,480
+  s_18e95ad2b698cc::t_6138d32e1886f7 406-407,300
+  s_1dce23f7622c73::t_0564a5ab73bec7 336,323-325,338-341,374-377,417,430
+  s_1dce23f7622c73::t_50311078487ded 337,360,368
+  s_1dce23f7622c73::t_f666ec7b256607 87,103
+  s_1dce23f7622c73::t_9737abef7ff957 298,301,372-373,458
+  s_18e95ad2b698cc::t_00e279c4954021 424-425,460-464
+  s_1dce23f7622c73::t_14ceaffda838de 437-439,441-448,450-455
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/TestingSlotManager.java
+  s_18e95ad2b698cc::t_6138d32e1886f7 132
+  s_1dce23f7622c73::t_15dd79681c6ad1 35,124-126
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_1dce23f7622c73::t_56cdce5139dea2 259,1171,1173,1286-1290,1207,1209-1212,1226-1227,166-168,260-261,1181-1185,1191,1198,1228-1232,1234-1242,1244-1247,1249-1258,1260-1269,1280-1285,1292-1297,1299-1309,1311-1329
+  s_1dce23f7622c73::t_e94b76390b322a 1194-1197,1213-1215
+  s_1dce23f7622c73::t_ee7d9ea3ce5503 1199-1206,1208
+  s_1dce23f7622c73::t_9737abef7ff957 28,1216-1221
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceRequirementsUpdateStatus.java
+  s_1dce23f7622c73::t_809260cb055eed 1-86
+flink-runtime/src/test/java/org/apache/flink/runtime/jobmaster/JobMasterTest.java
+  s_1dce23f7622c73::t_2c1c857cb89cea 2377
+  s_1dce23f7622c73::t_2534110907bb2f 2397-2399
+  s_1dce23f7622c73::t_f88b2338167c19 2402,2418,2422-2425,2428,2435-2438,2493,2496
+  s_1dce23f7622c73::t_9c697f157eb6af 2403-2404,2406,2503,105,2455,2460,2480,2486,2499
+  s_18e95ad2b698cc::t_f17f70a5e6aae8 2408,2379,2411,2413,2416-2417,2419,2432-2434,2446-2449,2462,2464-2478,2505,2451,2456,2458-2459,2481-2482,2487-2492
+  s_92ba98032c995d::t_99b408d719a1f3 2409-2410,2414-2415,2420-2421,2426-2427,2429-2431,2439-2445,2461,2463,2479,2484-2485,2495,2497,2506-2507,2450,2483,2494
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManager.java
+  s_18e95ad2b698cc::t_6138d32e1886f7 592-596,584-588,591
+  s_1dce23f7622c73::t_0564a5ab73bec7 574
+  s_1dce23f7622c73::t_1df5b628f44c83 575,582,589
+flink-core/src/main/java/org/apache/flink/configuration/ResourceManagerOptions.java
+  s_1dce23f7622c73::t_9737abef7ff957 268-270
+  s_1dce23f7622c73::t_ee7be526c82a30 271-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.49-trip",
+  "base_commit_sha": "261e68422fbb907d68c053a750db8fc315f45ceb",
+  "prompts": {},
+  "sessions": {
+    "s_18e95ad2b698cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13984-e29f-7452-a50d-0e474595ba06",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_92ba98032c995d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "46b52b7e-04b7-4542-8d62-9761bfa422ba",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
