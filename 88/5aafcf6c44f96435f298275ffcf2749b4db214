@@ -1,0 +1,69 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/messages/job/JobResourceRequirementsBody.java
+  s_a2fcdeda734010::t_f1adbc26f4ed93 114
+  s_a2fcdeda734010::t_d055f40165186e 51,63-66,79-80,84,90-92,100-101,115,120-121
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManagerGateway.java
+  s_a2fcdeda734010::t_1650e36e8a98a3 172,174-175
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  s_a2fcdeda734010::t_1650e36e8a98a3 466,575-578,1159-1161,1185
+  s_a2fcdeda734010::t_b4f4d98a256683 1543-1544
+flink-runtime/src/main/java/org/apache/flink/runtime/jobgraph/JobResourceRequirements.java
+  s_a2fcdeda734010::t_f1adbc26f4ed93 288
+  s_a2fcdeda734010::t_d055f40165186e 55,174-180,208-209,215-219,221-222,230-231,234,240-246,250,274-275,289,294,304-305
+flink-runtime/src/test/java/org/apache/flink/runtime/jobgraph/JobResourceRequirementsTest.java
+  s_a2fcdeda734010::t_410c847c32fdc5 169-184,192
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/TestingSlotManager.java
+  s_a2fcdeda734010::t_35194ea84eb4cb 42,51-57,63-70,75-76,137,145-146
+  s_a2fcdeda734010::t_f1adbc26f4ed93 34
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  s_a2fcdeda734010::t_44e91d6392fa6c 252-253,257-268,277-279,282-289
+  s_a2fcdeda734010::t_c66902ba04c8ea 22
+  s_a2fcdeda734010::t_f1adbc26f4ed93 331-332
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManager.java
+  s_a2fcdeda734010::t_1650e36e8a98a3 573-574,579
+flink-runtime/src/test/java/org/apache/flink/runtime/jobmaster/JobMasterTest.java
+  s_a2fcdeda734010::t_a0a5a035c49f20 2412,2503
+  s_a2fcdeda734010::t_410c847c32fdc5 2420-2424,2454,2459,2504
+  s_a2fcdeda734010::t_0d370a39cff4a0 2457-2458
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManagerTest.java
+  s_a2fcdeda734010::t_46219de293fca8 74
+  s_a2fcdeda734010::t_bd254284cac381 22,96-131,134-171,174-184
+  s_a2fcdeda734010::t_f1adbc26f4ed93 132-133,172-173
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_a2fcdeda734010::t_c66902ba04c8ea 1170-1172,1179-1182,1228-1229
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/timeline/TriggerCause.java
+  s_a2fcdeda734010::t_b4f4d98a256683 26-27
+flink-runtime/src/test/java/org/apache/flink/runtime/dispatcher/DispatcherTest.java
+  s_a2fcdeda734010::t_44946caf0684f5 2094,2096-2104,2107-2108,2110-2113
+  s_a2fcdeda734010::t_f7ce2d9335e747 2095
+  s_a2fcdeda734010::t_6aa4731bc3d78b 28,2105-2106
+  s_a2fcdeda734010::t_b4f4d98a256683 2109
+flink-runtime/src/main/java/org/apache/flink/runtime/dispatcher/Dispatcher.java
+  s_a2fcdeda734010::t_d055f40165186e 1682-1685
+  s_a2fcdeda734010::t_6aa4731bc3d78b 1664
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/TestingSlotManagerBuilder.java
+  s_a2fcdeda734010::t_f1adbc26f4ed93 25
+  s_a2fcdeda734010::t_35194ea84eb4cb 22-23,27-30,32,41-50,76-92,98-100
+flink-runtime/src/test/java/org/apache/flink/runtime/rest/messages/job/JobResourceRequirementsBodyTest.java
+  s_a2fcdeda734010::t_410c847c32fdc5 52
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveSchedulerTest.java
+  s_a2fcdeda734010::t_44946caf0684f5 2263
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/utils/TestingResourceManagerGateway.java
+  s_a2fcdeda734010::t_f1adbc26f4ed93 25
+  s_a2fcdeda734010::t_c66902ba04c8ea 142-143,289,427,431-435
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "885aafcf6c44f96435f298275ffcf2749b4db214",
+  "prompts": {},
+  "sessions": {
+    "s_a2fcdeda734010": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09fb6-3f45-7871-95fe-fbaa7cc27c32",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

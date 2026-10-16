@@ -1,0 +1,54 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_1dce23f7622c73::t_56cdce5139dea2 1232
+  h_8c0ffb5cf0720e 1227-1228,1305-1306
+  s_1dce23f7622c73::t_9737abef7ff957 1231
+  s_a2fcdeda734010::t_c66902ba04c8ea 1229-1230
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveSchedulerTest.java
+  s_08cb00630bd688::t_2ed9f4a01ff140 27,105-106,1210-1230,1243,1245-1259,1262-1265
+  s_08cb00630bd688::t_5cca29c07ab181 1231-1242,1244
+  s_08cb00630bd688::t_e2c0fac263ff84 1260
+  s_08cb00630bd688::t_1305116ac8846f 1261
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/utils/TestingResourceManagerGateway.java
+  h_8c0ffb5cf0720e 440
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManager.java
+  h_8c0ffb5cf0720e 584
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  s_08cb00630bd688::t_c48a1e1111931a 1169,1259,1271
+  s_08cb00630bd688::t_1305116ac8846f 1228
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  h_8c0ffb5cf0720e 357
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManagerGateway.java
+  h_8c0ffb5cf0720e 181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.49-trip",
+  "base_commit_sha": "414607552a3c62ff6bf9b10a30c2bcdd0b4799ef",
+  "prompts": {},
+  "sessions": {
+    "s_08cb00630bd688": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13516-b321-7140-b147-e45131c288a2",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_a2fcdeda734010": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09fb6-3f45-7871-95fe-fbaa7cc27c32",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

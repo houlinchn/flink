@@ -1,0 +1,27 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  h_8c0ffb5cf0720e 1168-1170
+  s_1dce23f7622c73::t_503330ff9ac764 1173
+flink-runtime/src/test/java/org/apache/flink/runtime/jobmaster/JobMasterTest.java
+  s_1dce23f7622c73::t_2c1c857cb89cea 2375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "403a9cc2a96189ce86a4f9cf0b63301e7eadc241",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  },
+  "sessions": {
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

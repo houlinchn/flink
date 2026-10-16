@@ -1,0 +1,14 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  h_8c0ffb5cf0720e 283-284,293,299,310,330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "7b05cb732904f4c0336a28ea4f3b5f8175d98aed",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

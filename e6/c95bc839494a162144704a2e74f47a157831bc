@@ -1,0 +1,28 @@
+.gitignore
+  s_0213635e7d3b69::t_38737bd1bd0288 76-79
+.gitlab-ci.yml
+  s_0213635e7d3b69::t_774dd742ac4836 1-37,42-47
+  s_0213635e7d3b69::t_098a8c957f2946 38-41
+  h_8c0ffb5cf0720e 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "e6c95bc839494a162144704a2e74f47a157831bc",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  },
+  "sessions": {
+    "s_0213635e7d3b69": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4263ff68-1a9f-4f44-b52d-cb1067f19f98",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

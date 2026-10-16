@@ -1,0 +1,19 @@
+flink-formats/flink-json/src/main/java/org/apache/flink/formats/json/JsonRowDataDeserializationSchema.java
+  s_a5354e7fcddb41::t_ca21bee1be27dc 87,89,91-103,109-115,117-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "009d00dba07e1a4b005586965139916546f07564",
+  "prompts": {},
+  "sessions": {
+    "s_a5354e7fcddb41": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db69073d-5edb-4451-86fa-b1c4d4613e33",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
