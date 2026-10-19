@@ -1,0 +1,41 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  s_1dce23f7622c73::t_0929a0cc523ea0 272,42,51,137,139,142-144,253,273,276,279-280,282,285,287-288,292,298,334,336-341,343-345,357-359,365-366,369
+  s_18e95ad2b698cc::t_6138d32e1886f7 333,281,329,342,346,348,350-356,360-361,363
+  s_1dce23f7622c73::t_50311078487ded 53,257,302-303
+  s_1dce23f7622c73::t_df303569598c1c 138,291,304-309,311-328,349,364
+  s_1dce23f7622c73::t_a84d2b16a180b5 140,277-278,286,367
+  s_1dce23f7622c73::t_12d5d09cd14bf3 141,290,296,362,368
+  s_1dce23f7622c73::t_0564a5ab73bec7 252
+  s_1dce23f7622c73::t_67854d4cefad7a 274-275
+  s_1dce23f7622c73::t_56cdce5139dea2 370-371
+  h_8c0ffb5cf0720e 283-284,293,299,330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.49-trip",
+  "base_commit_sha": "0dd5b2889abd5decba48b3704fb155e3060c0348",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  },
+  "sessions": {
+    "s_18e95ad2b698cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13984-e29f-7452-a50d-0e474595ba06",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

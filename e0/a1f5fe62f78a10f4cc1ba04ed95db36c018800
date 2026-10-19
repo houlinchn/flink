@@ -1,0 +1,42 @@
+flink-runtime/src/test/java/org/apache/flink/runtime/jobmaster/JobMasterTest.java
+  s_1dce23f7622c73::t_2c1c857cb89cea 2375
+  s_1dce23f7622c73::t_2534110907bb2f 2395-2397
+  s_1dce23f7622c73::t_f88b2338167c19 2400
+  s_1dce23f7622c73::t_9c697f157eb6af 2401-2402,2404
+  s_18e95ad2b698cc::t_f17f70a5e6aae8 2406
+  s_92ba98032c995d::t_99b408d719a1f3 2407-2408
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_1dce23f7622c73::t_56cdce5139dea2 255,1165,1167,1190,1195,1217-1220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.49-trip",
+  "base_commit_sha": "e0a1f5fe62f78a10f4cc1ba04ed95db36c018800",
+  "prompts": {},
+  "sessions": {
+    "s_18e95ad2b698cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13984-e29f-7452-a50d-0e474595ba06",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_92ba98032c995d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "46b52b7e-04b7-4542-8d62-9761bfa422ba",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

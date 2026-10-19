@@ -1,0 +1,52 @@
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManagerDefaultResourceAllocationStrategyITCase.java
+  s_1dce23f7622c73::t_cd8107557032dc 26,38,43,70-125,129-172,371-373,243-245
+  s_1dce23f7622c73::t_ed9f40d659d803 174,248-269,274-283,285-304,306,310-321,324-325,332-342,346-347,358-359,362-363,375,177-192,197-201,203-205,208-209,216,218-220,227,229,231,247
+  s_1dce23f7622c73::t_15dd79681c6ad1 126-128,284,307-309,367-369,202,213
+  s_1dce23f7622c73::t_3716bdf49099c6 270-273,305,322-323,326-331,343-345,348-357,193-196,221-222,224-226,235
+  s_1dce23f7622c73::t_f74059fd8b905b 360-361,364-366,370,206,211-212
+  s_18e95ad2b698cc::t_f17f70a5e6aae8 374,214,246
+  s_a2fcdeda734010::t_c72747114a0be4 176,223,228,230,232-234,236-242
+  s_18e95ad2b698cc::t_0bc32cdb759a65 207,210,215,217
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManager.java
+  s_1dce23f7622c73::t_8953672bf13c53 295-296,406-407,67,104,297,299,302-304,346,369-371,378-379,394,409-414,417-419,422-425,447-448,450,456-464,468,471
+  s_18e95ad2b698cc::t_6138d32e1886f7 397-398,300
+  s_1dce23f7622c73::t_0564a5ab73bec7 336,323-325,338-341,374-377,408,421
+  s_1dce23f7622c73::t_50311078487ded 337,360,368
+  s_1dce23f7622c73::t_f666ec7b256607 87,103
+  s_1dce23f7622c73::t_9737abef7ff957 298,301,372-373,449
+  s_18e95ad2b698cc::t_00e279c4954021 415-416,451-455
+  s_1dce23f7622c73::t_14ceaffda838de 428-430,432-439,441-446
+  s_a2fcdeda734010::t_c72747114a0be4 381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.49-trip",
+  "base_commit_sha": "721b4ea7a18eb2250fc89021f31d91af1bca9e41",
+  "prompts": {},
+  "sessions": {
+    "s_18e95ad2b698cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13984-e29f-7452-a50d-0e474595ba06",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_a2fcdeda734010": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09fb6-3f45-7871-95fe-fbaa7cc27c32",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
