@@ -1,0 +1,26 @@
+flink-formats/flink-hermes/src/main/java/org/apache/flink/formats/hermes/json/SqlHermesJsonDeserializationSchema.java
+  s_dc38b069085c1b::t_6dfe9ccfa1ed2a 4
+  s_dc38b069085c1b::t_a4866ff5cbb765 182,188,190
+  s_dc38b069085c1b::t_bb3c3c4572cd05 132,138,140,154
+  s_dc38b069085c1b::t_5155b3c0454fef 92
+  s_dc38b069085c1b::t_065bf8427db574 204
+  s_dc38b069085c1b::t_6fff0cc918a6fb 41
+flink-formats/flink-hermes/src/main/java/com/ctrip/utils/schema/RawBodyHermesJsonConsumerMessageDeserializationSchema.java
+  s_dc38b069085c1b::t_87f2086b11cef9 1-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.50-trip",
+  "base_commit_sha": "a20b481c984b366607355e7b188345629b1adbd2",
+  "prompts": {},
+  "sessions": {
+    "s_dc38b069085c1b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6837e562-80af-4fdf-8305-613de9aece7d",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
