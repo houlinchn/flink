@@ -1,0 +1,21 @@
+flink-formats/flink-hermes/src/main/java/com/ctrip/utils/schema/RawBodyHermesJsonConsumerMessageDeserializationSchema.java
+  s_dc38b069085c1b::t_b54e6c9ce1891e 9
+  s_dc38b069085c1b::t_4ace6e07be2a6e 68-70,74-75,92-98
+  s_dc38b069085c1b::t_7d64021f7d7f85 30-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.51-trip",
+  "base_commit_sha": "5664d6983ddaf554794d69e062556e8981014b51",
+  "prompts": {},
+  "sessions": {
+    "s_dc38b069085c1b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6837e562-80af-4fdf-8305-613de9aece7d",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
