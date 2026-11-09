@@ -1,0 +1,21 @@
+docker/README.md
+  s_d85995998a49d7::t_8ec73642fccbbb 43
+docker/flink/package-dist.sh
+  s_d85995998a49d7::t_8ec73642fccbbb 45-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "ec09be1909aa2d04f9a04947b5eebf134df9bfe3",
+  "prompts": {},
+  "sessions": {
+    "s_d85995998a49d7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e5639bed5ffeKo6eeYtj7pxLzZ",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    }
+  }
+}
