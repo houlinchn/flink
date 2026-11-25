@@ -1,0 +1,31 @@
+flink-kubernetes/src/main/java/org/apache/flink/kubernetes/KubernetesClusterDescriptor.java
+  s_0c90329a0a9d06::t_137ac08d286d72 86-88,93-100,104-105,112-113
+  s_0c90329a0a9d06::t_1bc7f7f41de5c9 126
+flink-kubernetes/src/test/java/org/apache/flink/kubernetes/kubeclient/FlinkKubeClientFactoryTest.java
+  s_0c90329a0a9d06::t_bdbaf0aac823bd 51
+  s_0c90329a0a9d06::t_33c814641de4e5 1-50,52-62,64-74,76-107
+  s_0c90329a0a9d06::t_5ef92dc80de038 63,75
+flink-kubernetes/src/main/java/org/apache/flink/kubernetes/KubernetesClusterClientFactory.java
+  s_0c90329a0a9d06::t_2eb3a610c14a68 55-67,76-77
+flink-kubernetes/src/main/java/org/apache/flink/kubernetes/kubeclient/FlinkKubeClientFactory.java
+  s_0c90329a0a9d06::t_66a27fea205424 144-149,154-162,171-173
+  s_0c90329a0a9d06::t_2600550a9c3ec5 25
+  s_0c90329a0a9d06::t_dec23df459f146 143,150-153,163-170
+  s_0c90329a0a9d06::t_106993c40b9e75 53-81,83-88,94-105,116,118-121,127-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "1b33620529d1574ab4b42cc24b41683cae49fd92",
+  "prompts": {},
+  "sessions": {
+    "s_0c90329a0a9d06": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_df252db38fferYqSevyxd32bpk",
+        "model": "ada/deepseek-v4.1-flash"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    }
+  }
+}
