@@ -1,0 +1,19 @@
+flink-kubernetes/src/main/java/org/apache/flink/kubernetes/kubeclient/FlinkKubeClientFactory.java
+  s_0c90329a0a9d06::t_f55748ab05b752 131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "9083a2051a8f92334818276c4b7201bac986f2b3",
+  "prompts": {},
+  "sessions": {
+    "s_0c90329a0a9d06": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_df252db38fferYqSevyxd32bpk",
+        "model": "kiro-rs/claude-sonnet-5-5"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    }
+  }
+}
