@@ -1,0 +1,41 @@
+flink-formats/flink-json/src/main/java/org/apache/flink/formats/json/JsonRowDataDeserializationSchema.java
+  s_a5354e7fcddb41::t_cfa5460d0ef760 74-98
+flink-formats/flink-json/src/main/java/org/apache/flink/formats/json/JsonFormatFactory.java
+  s_a5354e7fcddb41::t_61bc526c44f533 56
+  s_a5354e7fcddb41::t_d93266941b93f6 88
+  s_a5354e7fcddb41::t_cc8f14048c8d2c 247
+  s_a5354e7fcddb41::t_52043a6b071dda 113-114,122-123
+flink-formats/flink-json/src/main/java/org/apache/flink/formats/json/JsonFormatOptions.java
+  s_a5354e7fcddb41::t_babe7a6369ce50 104-115
+flink-formats/flink-json/src/test/java/org/apache/flink/formats/json/JsonRowDataSerDeSchemaTest.java
+  s_a5354e7fcddb41::t_39acc128d0a448 523,527
+  s_a5354e7fcddb41::t_a26399c3007f3e 875,887,891,895,899,903,907,911,934,938,942,947,950,958,963,967,971
+flink-formats/flink-json/src/main/java/org/apache/flink/formats/json/JsonParserToRowDataConverters.java
+  s_a5354e7fcddb41::t_ca531fbcc88713 418,420
+flink-formats/flink-json/src/main/java/org/apache/flink/formats/json/AbstractJsonDeserializationSchema.java
+  s_a5354e7fcddb41::t_6e72f7292b44d9 162-163,165-167,170,183,197-199,201
+  s_a5354e7fcddb41::t_886d94fc3bd971 60-62
+  s_a5354e7fcddb41::t_f3468f2d2442fa 80-85,96-111,121
+  s_a5354e7fcddb41::t_d8bff18fb31c00 159,164,168-169,171-175,178-182,184-185,189,194
+  s_a5354e7fcddb41::t_412487fc9a5eb3 37-39
+  s_a5354e7fcddb41::t_5c088b05e64cb9 160-161,176-177,186-188,190-193,195-196,200,202-203
+  s_a5354e7fcddb41::t_66146e6dc71baf 43
+flink-formats/flink-json/src/main/java/org/apache/flink/formats/json/JsonParserRowDataDeserializationSchema.java
+  s_a5354e7fcddb41::t_b7ce2bbe6b4515 87-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "a4484febcfdf3de2241c7e50daedc21775e944bf",
+  "prompts": {},
+  "sessions": {
+    "s_a5354e7fcddb41": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db69073d-5edb-4451-86fa-b1c4d4613e33",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}

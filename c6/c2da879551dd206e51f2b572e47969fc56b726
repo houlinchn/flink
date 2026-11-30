@@ -1,0 +1,31 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_1dce23f7622c73::t_56cdce5139dea2 255,1182,1204-1205
+  s_1dce23f7622c73::t_e94b76390b322a 1177
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManager.java
+  s_1dce23f7622c73::t_8953672bf13c53 352,379-380
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/utils/TestingResourceManagerGateway.java
+  s_1dce23f7622c73::t_387d2610d157e9 270-271
+  s_1dce23f7622c73::t_89b52c6a4a992b 391-393
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveSchedulerTest.java
+  s_1dce23f7622c73::t_cd8107557032dc 1127-1128
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  s_1dce23f7622c73::t_0929a0cc523ea0 258
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManagerGateway.java
+  s_1dce23f7622c73::t_809260cb055eed 174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "c6c2da879551dd206e51f2b572e47969fc56b726",
+  "prompts": {},
+  "sessions": {
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

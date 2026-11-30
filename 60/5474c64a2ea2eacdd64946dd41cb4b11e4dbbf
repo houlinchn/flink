@@ -1,0 +1,21 @@
+flink-formats/flink-hermes/pom.xml
+  s_ff0b7e04d06d96::t_3b679dffdf9c13 49-56
+flink-formats/flink-sql-hermes/pom.xml
+  s_ff0b7e04d06d96::t_2fe129cdc5a4c7 93-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "605474c64a2ea2eacdd64946dd41cb4b11e4dbbf",
+  "prompts": {},
+  "sessions": {
+    "s_ff0b7e04d06d96": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ff19caedbffeKjnL3GMQjgVxEA",
+        "model": "claude-opus-5"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    }
+  }
+}

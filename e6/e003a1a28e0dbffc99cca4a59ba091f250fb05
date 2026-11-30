@@ -1,0 +1,16 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/timeline/TriggerCause.java
+  h_8c0ffb5cf0720e 25-27
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  h_8c0ffb5cf0720e 1220,1227-1228,1481,1487-1489,1492-1503,1535-1539,1562
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "e6e003a1a28e0dbffc99cca4a59ba091f250fb05",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

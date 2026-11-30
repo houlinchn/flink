@@ -1,0 +1,71 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManager.java
+  s_1dce23f7622c73::t_8953672bf13c53 415-416,67,104,297,299,302-304,346,369-371,378-379,403,418-429,431-436,456-457,459-463,465-473,477,480
+  s_1dce23f7622c73::t_0564a5ab73bec7 336,323-325,338-341,374-377,417,430,464
+  s_1dce23f7622c73::t_50311078487ded 337,360,368
+  s_1dce23f7622c73::t_d4c0512b42d4b5 381-384,386-390
+  s_1dce23f7622c73::t_f666ec7b256607 87,103
+  s_1dce23f7622c73::t_9737abef7ff957 298,300-301,372-373,385,458
+  s_1dce23f7622c73::t_14ceaffda838de 437-455
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_1dce23f7622c73::t_56cdce5139dea2 259,1286-1288,1178,1180,1207,1209-1212,1226-1227,166-168,260-261,1181-1185,1191,1198,1222,1225,1228-1285,1291-1329
+  s_1dce23f7622c73::t_503330ff9ac764 1177
+  s_1dce23f7622c73::t_e94b76390b322a 1194-1197,1213-1215
+  s_1dce23f7622c73::t_ee7d9ea3ce5503 1199-1206,1208
+  s_1dce23f7622c73::t_9737abef7ff957 28,1216-1221,1223-1224
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManager.java
+  s_1dce23f7622c73::t_1df5b628f44c83 572,575,582-591
+  s_1dce23f7622c73::t_0564a5ab73bec7 573-574
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/SlotManager.java
+  s_1dce23f7622c73::t_0564a5ab73bec7 35,94-96
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManagerDefaultResourceAllocationStrategyITCase.java
+  s_1dce23f7622c73::t_cd8107557032dc 26,38,43,70-125,129-169,298-300
+  s_1dce23f7622c73::t_ed9f40d659d803 33,41,46,175-196,201-210,212-231,233,237-248,251-252,259-269,273-274,285-286,289-290,302
+  s_1dce23f7622c73::t_15dd79681c6ad1 126-128,211,234-236,294-296
+  s_1dce23f7622c73::t_3716bdf49099c6 197-200,232,249-250,253-258,270-272,275-284
+  s_1dce23f7622c73::t_f74059fd8b905b 287-288,291-293,297
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManagerGateway.java
+  s_1dce23f7622c73::t_809260cb055eed 181,172-173,176-180,183
+  s_1dce23f7622c73::t_1df5b628f44c83 58
+  s_1dce23f7622c73::t_9737abef7ff957 174-175
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/TestingSlotManager.java
+  s_1dce23f7622c73::t_15dd79681c6ad1 35,124-126
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceRequirementsUpdateStatus.java
+  s_1dce23f7622c73::t_809260cb055eed 1-86
+flink-core/src/main/java/org/apache/flink/configuration/ResourceManagerOptions.java
+  s_1dce23f7622c73::t_9737abef7ff957 268-270
+  s_1dce23f7622c73::t_ee7be526c82a30 271-280
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  s_1dce23f7622c73::t_0929a0cc523ea0 272,42,51,137,139,142-144,250,253,273,276,279-280,282-285,287-288,292-293,298-299,330,334-341,343-348,352-360,365-366,369
+  s_1dce23f7622c73::t_50311078487ded 53,257,302-303
+  s_1dce23f7622c73::t_df303569598c1c 138,291,304-328,349-350,364
+  s_1dce23f7622c73::t_a84d2b16a180b5 140,277-278,286,367
+  s_1dce23f7622c73::t_12d5d09cd14bf3 141,281,290,296,329,342,351,361-363,368
+  s_1dce23f7622c73::t_0564a5ab73bec7 251-252
+  s_1dce23f7622c73::t_67854d4cefad7a 274-275
+  s_1dce23f7622c73::t_56cdce5139dea2 370-371
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/utils/TestingResourceManagerGateway.java
+  s_1dce23f7622c73::t_387d2610d157e9 284-285,141-152,286-290,293-297,300-304,427-428,434,440
+  s_1dce23f7622c73::t_89b52c6a4a992b 429-431,153,291-292,298-299,305-306,423,426,432-433,435-439
+  s_1dce23f7622c73::t_0564a5ab73bec7 424-425
+flink-runtime/src/test/java/org/apache/flink/runtime/jobmaster/JobMasterTest.java
+  s_1dce23f7622c73::t_2c1c857cb89cea 2377
+  s_1dce23f7622c73::t_f88b2338167c19 2413-2438,2461,2479,2484-2485,2493,2495-2497,2507
+  s_1dce23f7622c73::t_2534110907bb2f 2449,2462-2476
+  s_1dce23f7622c73::t_9c697f157eb6af 2503,105,2412,2450-2460,2480-2483,2486-2492,2494,2498-2500
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.44-trip",
+  "base_commit_sha": "e592442d46d146df10701803c21d45f00f36f10d",
+  "prompts": {},
+  "sessions": {
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/checkpoint/OperatorCoordinatorCheckpointContext.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 22,28,83,86-88
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 84-85
+flink-runtime/src/main/java/org/apache/flink/runtime/dispatcher/Dispatcher.java
+  s_b5ecd8e87ab9c9::t_f845622e60efb0 27
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 108,145,1333,1335-1337,1342,1345-1347
+  s_b5ecd8e87ab9c9::t_042305c19c4b64 1332,1334,1338-1341,1343-1344
+flink-runtime/src/main/java/org/apache/flink/runtime/source/coordinator/SourceCoordinator.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 879-880,883
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 29,881-882
+flink-runtime/src/main/java/org/apache/flink/runtime/webmonitor/RestfulGateway.java
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 24,138
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 51,137,139-141
+flink-core/src/main/java/org/apache/flink/api/connector/source/SplitEnumerator.java
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 124-125
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 28-29,123,126-127
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/SchedulerBase.java
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 28,1017-1018,1020-1026
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 107,1016,1019,1027-1033
+flink-clients/src/main/java/org/apache/flink/client/program/ClusterClient.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 122-126
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/messages/cluster/JobManagerSourceParameterHeaders.java
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 37-40,43-44,46
+  s_b5ecd8e87ab9c9::t_005bdd09b0fdaa 86-90
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 1-36,41-42,45,47-85,91
+flink-runtime/src/main/java/org/apache/flink/runtime/operators/coordination/OperatorCoordinatorHolder.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 244,247
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 245-246
+  s_b5ecd8e87ab9c9::t_145bb0a75fdc4b 24
+flink-clients/src/main/java/org/apache/flink/client/program/rest/RestClusterClient.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 58-59,86,700-708,712
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 709-711,713
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/handler/sourcecoordinator/SourceCoordinationHandlerResponse.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 1-32,34-58,66-68,70-71
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 33,59-65,69
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/handler/sourcecoordinator/SourceCoordinationHandler.java
+  s_b5ecd8e87ab9c9::t_7b231980e72273 38
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 51,54-58,63-64,69-70,80-84,89-90,97-98,116-118,120-122,125-127
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 1-37,39-50,52-53,59-60,62,65-68,71-77,79,85-88,91-96,99-108,115,119,123-124,128-132
+  s_b5ecd8e87ab9c9::t_9e2acf3242cc3a 78
+  s_b5ecd8e87ab9c9::t_cb0bbd84f3068b 61
+  s_b5ecd8e87ab9c9::t_3b7cfa5ee9d162 109-114
+flink-runtime/src/main/java/org/apache/flink/runtime/operators/coordination/RecreateOnResetOperatorCoordinator.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 27,182-184,469,473-475
+  s_b5ecd8e87ab9c9::t_e63302d387e7cf 23
+  s_b5ecd8e87ab9c9::t_fce73816fa000a 179-181
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 470-472
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/SchedulerNG.java
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 24
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 56,151-154
+flink-core/src/main/java/org/apache/flink/api/connector/source/HotUpdateConfigAcknowledge.java
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 69-75
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 1-68,76-77
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMasterGateway.java
+  s_b5ecd8e87ab9c9::t_1b3e98eb4aac9f 24
+  s_b5ecd8e87ab9c9::t_aa7bfc759cdfbd 241
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 51,239-240,242-243
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 25
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 103,981-982,984
+  s_b5ecd8e87ab9c9::t_14dd058ec02bce 983
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/handler/sourcecoordinator/SourceTablesRequestBody.java
+  s_b5ecd8e87ab9c9::t_f709e31d2d98c8 26
+  s_b5ecd8e87ab9c9::t_80dc9905704384 42,46,51-53
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 1-25,27-41,43-45,47-50,54-65
+flink-runtime/src/main/java/org/apache/flink/runtime/webmonitor/WebMonitorEndpoint.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 109,607-608
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 609-613,879-882
+flink-runtime/src/main/java/org/apache/flink/runtime/source/coordinator/SourceCoordinatorParameter.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 1-49
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/handler/sourcecoordinator/SourceTablesMessageParameters.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 1-48
+flink-runtime/src/main/java/org/apache/flink/runtime/operators/coordination/OperatorCoordinator.java
+  s_b5ecd8e87ab9c9::t_7d686f25fea7b3 34,174-176
+  s_b5ecd8e87ab9c9::t_0125b6087f50c2 24,172-173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.51-trip",
+  "base_commit_sha": "68766bf5d0d67a6c882a66174faa41cab4b3ff84",
+  "prompts": {},
+  "sessions": {
+    "s_b5ecd8e87ab9c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957d719f-4cb8-425b-867d-8016c7aaaaf6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+docker/README.md
+  s_d85995998a49d7::t_0a02e71f1f1eeb 20-50,52-56,63-67
+  s_d85995998a49d7::t_5c3d9bf51b32f9 51
+  s_d85995998a49d7::t_b4ea947a5a96d8 57-62
+.gitignore
+  s_d85995998a49d7::t_5c3d9bf51b32f9 80-83
+.gitlab-ci.yml
+  s_d85995998a49d7::t_b4ea947a5a96d8 336-439
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "55b7c94c4c515cde22b5785ade622a0062c7768a",
+  "prompts": {},
+  "sessions": {
+    "s_d85995998a49d7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e5639bed5ffeKo6eeYtj7pxLzZ",
+        "model": "codex/gpt-6.1-sol"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_1dce23f7622c73::t_50311078487ded 1179-1180
+  s_1dce23f7622c73::t_f9fdb8b7ceae8a 1175-1177
+flink-runtime/src/test/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveSchedulerTest.java
+  h_8c0ffb5cf0720e 223
+  s_1dce23f7622c73::t_cd8107557032dc 1132-1145,1147-1150
+  s_1dce23f7622c73::t_f9fdb8b7ceae8a 1130-1131,1146
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptive/AdaptiveScheduler.java
+  s_1dce23f7622c73::t_f9fdb8b7ceae8a 1187-1188
+  s_1dce23f7622c73::t_50311078487ded 1189-1200
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/TestingSlotManager.java
+  s_1dce23f7622c73::t_50311078487ded 123
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManager.java
+  s_1dce23f7622c73::t_50311078487ded 312,323-324,342,350
+  s_1dce23f7622c73::t_d4c0512b42d4b5 352-360
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/utils/TestingResourceManagerGateway.java
+  s_1dce23f7622c73::t_50311078487ded 389
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManagerGateway.java
+  s_1dce23f7622c73::t_50311078487ded 173
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/slotmanager/SlotManager.java
+  s_1dce23f7622c73::t_50311078487ded 93
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManager.java
+  s_1dce23f7622c73::t_50311078487ded 573
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  s_1dce23f7622c73::t_50311078487ded 51,241,245,269-272
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/SchedulerNG.java
+  s_1dce23f7622c73::t_50311078487ded 242-245,248-253
+  s_1dce23f7622c73::t_f9fdb8b7ceae8a 246-247
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/slotmanager/FineGrainedSlotManagerDefaultResourceAllocationStrategyITCase.java
+  s_1dce23f7622c73::t_cd8107557032dc 26,37,41,67-167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.43-trip",
+  "base_commit_sha": "7dbabfcc62a5d37d6074f3a72948b2807acced80",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  },
+  "sessions": {
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

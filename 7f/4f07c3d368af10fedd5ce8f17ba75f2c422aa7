@@ -1,0 +1,22 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManagerGateway.java
+  h_8c0ffb5cf0720e 181,184
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  h_8c0ffb5cf0720e 357,369
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/utils/TestingResourceManagerGateway.java
+  h_8c0ffb5cf0720e 440,445
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  h_8c0ffb5cf0720e 1239,1249,1254,1265,1276,1297,1304,1316
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManager.java
+  h_8c0ffb5cf0720e 584,591
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.49-trip",
+  "base_commit_sha": "7f4f07c3d368af10fedd5ce8f17ba75f2c422aa7",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

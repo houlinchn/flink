@@ -1,0 +1,106 @@
+flink-runtime/src/main/java/org/apache/flink/runtime/jobmaster/JobMaster.java
+  s_1dce23f7622c73::t_56cdce5139dea2 259,1173,1175,1292-1296,1212,1214-1217,1232-1233,166-168,260-261,1186-1190,1196,1203,1234-1238,1240-1248,1250-1253,1255-1264,1266-1275,1286-1291,1298-1303,1305-1315,1317-1335
+  s_1dce23f7622c73::t_e94b76390b322a 1199-1202,1218-1220
+  s_1dce23f7622c73::t_ee7d9ea3ce5503 1204-1211,1213
+  s_1dce23f7622c73::t_9737abef7ff957 28,1221-1226
+  s_a2fcdeda734010::t_c66902ba04c8ea 1170-1172,1179-1182
+  h_8c0ffb5cf0720e 1239,1249,1254,1265,1297,1316
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManager.java
+  s_18e95ad2b698cc::t_6138d32e1886f7 593-597,585-589,592
+  s_1dce23f7622c73::t_0564a5ab73bec7 575
+  s_1dce23f7622c73::t_1df5b628f44c83 576,583,590
+  s_a2fcdeda734010::t_1650e36e8a98a3 573-574,579
+  h_8c0ffb5cf0720e 572,591
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManagerTest.java
+  s_a2fcdeda734010::t_bd254284cac381 22,96-124,126-131,134-170,174-180
+  s_a2fcdeda734010::t_46219de293fca8 74
+  s_a2fcdeda734010::t_f1adbc26f4ed93 132-133,172-173
+  s_18e95ad2b698cc::t_f17f70a5e6aae8 181-185
+flink-runtime/src/test/java/org/apache/flink/runtime/resourcemanager/utils/TestingResourceManagerGateway.java
+  s_18e95ad2b698cc::t_6138d32e1886f7 286-287,436-438,152,154-155,293-294,300-301,303,307-308,442-444,446
+  s_1dce23f7622c73::t_89b52c6a4a992b 422-424,429,439
+  s_1dce23f7622c73::t_387d2610d157e9 144-151,153,290-292,296-299,302,304-306,430,441,447
+  s_1dce23f7622c73::t_0564a5ab73bec7 426,428
+  s_a2fcdeda734010::t_f1adbc26f4ed93 25
+  s_a2fcdeda734010::t_c66902ba04c8ea 142-143,289,427,431-435
+  h_8c0ffb5cf0720e 288,295,425,445
+flink-runtime/src/test/java/org/apache/flink/runtime/jobmaster/JobMasterTest.java
+  s_1dce23f7622c73::t_2c1c857cb89cea 2385
+  s_1dce23f7622c73::t_2534110907bb2f 2405-2407
+  s_1dce23f7622c73::t_f88b2338167c19 2410,2426,2433-2436,2439,2446-2449,2506,2509
+  s_1dce23f7622c73::t_9c697f157eb6af 2411-2412,2414,2515,105,2468,2473,2493,2499
+  s_18e95ad2b698cc::t_f17f70a5e6aae8 2416,2387,2419,2421,2424-2425,2427,2443-2445,2457-2460,2475,2477-2491,2517,2463,2469,2471-2472,2494-2495,2500-2505,2432,2520,2524,2527,2543-2545,2553,2555-2557,2563,2565,2567-2581,2585-2586,2604-2605,2608,2464,2470,2559
+  s_92ba98032c995d::t_99b408d719a1f3 2417-2418,2422-2423,2437-2438,2440-2442,2450-2456,2474,2476,2492,2497-2498,2508,2510,2518-2519,2461,2496,2507,2465-2466,213,2521-2523,2525-2526,2528-2530,2533-2542,2546-2552,2554,2558,2560-2562,2564,2566,2582-2584,2587-2603,2606-2607,2609-2612,2614-2623
+  s_a2fcdeda734010::t_a0a5a035c49f20 2420,2511
+  s_a2fcdeda734010::t_410c847c32fdc5 2428-2431,2462,2467,2512
+  s_92ba98032c995d::t_e5a6fb0fb577ef 138,145,153,155
+  s_92ba98032c995d::t_185c72e88e4547 210-212
+  s_92ba98032c995d::t_6fc8961724ee99 2531-2532
+  s_92ba98032c995d::t_8e9f3ed0c43daa 2613
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/active/ActiveResourceManager.java
+  s_1dce23f7622c73::t_0929a0cc523ea0 293,43,52,138,140,143-145,255,294,297,300-301,303,306,308-309,313,319,356,358-363,365-367,379-381,387-388,391
+  s_18e95ad2b698cc::t_6138d32e1886f7 355,302,351,364,368,370,372-378,382-383,385,263,268
+  s_1dce23f7622c73::t_50311078487ded 54,269,323-324
+  s_1dce23f7622c73::t_df303569598c1c 139,312,325-330,333-350,371,386
+  s_1dce23f7622c73::t_a84d2b16a180b5 141,298-299,307,389
+  s_1dce23f7622c73::t_12d5d09cd14bf3 142,311,317,384,390
+  s_1dce23f7622c73::t_0564a5ab73bec7 254
+  s_1dce23f7622c73::t_67854d4cefad7a 295-296
+  s_1dce23f7622c73::t_56cdce5139dea2 392-393
+  h_8c0ffb5cf0720e 304-305,314,320,352,251,369
+  s_a2fcdeda734010::t_c66902ba04c8ea 22
+  s_a2fcdeda734010::t_44e91d6392fa6c 252-253,257-262,264-267,277-279,282-289
+  s_a2fcdeda734010::t_f1adbc26f4ed93 331-332
+flink-runtime/src/main/java/org/apache/flink/runtime/resourcemanager/ResourceManagerGateway.java
+  s_1dce23f7622c73::t_809260cb055eed 182,177,179-180
+  s_18e95ad2b698cc::t_6138d32e1886f7 185,178
+  s_1dce23f7622c73::t_1df5b628f44c83 58
+  s_1dce23f7622c73::t_9737abef7ff957 176
+  s_a2fcdeda734010::t_1650e36e8a98a3 172,174-175
+  h_8c0ffb5cf0720e 173,184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.49-trip",
+  "base_commit_sha": "a06f506c4e6ab1958853266e6255647ba5756d24",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  },
+  "sessions": {
+    "s_18e95ad2b698cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13984-e29f-7452-a50d-0e474595ba06",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_1dce23f7622c73": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07a76-e239-7441-b8ca-994d96aec3a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_92ba98032c995d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "46b52b7e-04b7-4542-8d62-9761bfa422ba",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    },
+    "s_a2fcdeda734010": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09fb6-3f45-7871-95fe-fbaa7cc27c32",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
