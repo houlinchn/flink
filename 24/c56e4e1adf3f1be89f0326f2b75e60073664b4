@@ -1,0 +1,21 @@
+.gitlab-ci.yml
+  s_d85995998a49d7::t_2e953c8b8bde03 88,90-95,98
+docker/README.md
+  s_d85995998a49d7::t_2e953c8b8bde03 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "24c56e4e1adf3f1be89f0326f2b75e60073664b4",
+  "prompts": {},
+  "sessions": {
+    "s_d85995998a49d7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_e5639bed5ffeKo6eeYtj7pxLzZ",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    }
+  }
+}

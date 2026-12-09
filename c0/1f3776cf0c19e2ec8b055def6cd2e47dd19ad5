@@ -1,0 +1,19 @@
+.gitlab-ci.yml
+  s_e5eb7f55a03847::t_6faad0b4a02f9c 1-9,11-17,19-22,24-27,36,62-65,67,80,82-101,106-118,121,144-158,160,227-237,239,244-245,278-291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.51-trip",
+  "base_commit_sha": "c01f3776cf0c19e2ec8b055def6cd2e47dd19ad5",
+  "prompts": {},
+  "sessions": {
+    "s_e5eb7f55a03847": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1870a-6842-74d0-8981-ec39e95d1f67",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}

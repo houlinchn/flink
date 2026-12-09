@@ -1,0 +1,22 @@
+flink-kubernetes/src/main/java/org/apache/flink/kubernetes/kubeclient/FlinkKubeClientFactory.java
+  s_0c90329a0a9d06::t_40c9485430d9d8 60-80,82-103,109-116,118-121,127,129,132,138-141
+  s_0c90329a0a9d06::t_e726a0f56b9738 130-131
+  s_0c90329a0a9d06::t_d3bb61cc683755 24
+  s_0c90329a0a9d06::t_3372646b400008 117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "e48a3e560a27a907311a42ba8d736441db766169",
+  "prompts": {},
+  "sessions": {
+    "s_0c90329a0a9d06": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_df252db38fferYqSevyxd32bpk",
+        "model": "ada/deepseek-v4.1-flash"
+      },
+      "human_author": "zhouyiqun <zhouyiqun@trip.com>"
+    }
+  }
+}

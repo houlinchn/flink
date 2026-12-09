@@ -1,0 +1,356 @@
+flink-end-to-end-tests/flink-parent-child-classloading-test-lib-package/pom.xml
+  h_8c0ffb5cf0720e 32
+flink-formats/flink-sequence-file/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-table-api-bridge-base/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-walkthroughs/flink-walkthrough-datastream-java/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-end-to-end-tests/flink-stream-state-ttl-test/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-end-to-end-tests/flink-end-to-end-tests-common/pom.xml
+  h_8c0ffb5cf0720e 25
+flink-connectors/flink-connector-base/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-filesystems/flink-s3-fs-presto/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-table/flink-table-planner-loader/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-test-utils-parent/flink-connector-test-utils/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-clients/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-end-to-end-tests-scala/pom.xml
+  h_8c0ffb5cf0720e 24
+flink-end-to-end-tests/flink-metrics-availability-test/pom.xml
+  h_8c0ffb5cf0720e 25
+flink-metrics/flink-metrics-influxdb/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-table-api-java/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-end-to-end-tests/flink-cli-test/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-filesystems/flink-gs-fs-hadoop/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-architecture-tests/flink-architecture-tests-test/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-yarn-tests/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-state-backends/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-metrics/flink-metrics-statsd/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-formats/flink-sql-json/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-queryable-state/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-table/flink-table-code-splitter/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-end-to-end-tests/flink-state-evolution-test/pom.xml
+  h_8c0ffb5cf0720e 25
+flink-formats/flink-avro/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-filesystems/flink-azure-fs-hadoop/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-test-utils-parent/flink-test-utils-connector/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-batch-sql-test/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-table/flink-sql-jdbc-driver-bundle/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-tpch-test/pom.xml
+  h_8c0ffb5cf0720e 24
+flink-formats/flink-sql-avro-confluent-registry/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-models/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-test-utils-parent/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-file-sink-test/pom.xml
+  h_8c0ffb5cf0720e 25
+flink-state-backends/flink-statebackend-heap-spillable/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-formats/flink-sql-avro/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-formats/flink-sql-csv/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-end-to-end-tests/flink-end-to-end-tests-table-api/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-end-to-end-tests/flink-plugins-test/dummy-fs/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-filesystems/flink-fs-hadoop-shaded/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-formats/flink-sql-parquet/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-metrics/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-table-api-java-uber/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-rpc/flink-rpc-akka-loader/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-connectors/flink-connector-datagen-test/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-formats/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-formats/flink-sql-protobuf/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-end-to-end-tests/flink-metrics-reporter-prometheus-test/pom.xml
+  h_8c0ffb5cf0720e 25
+flink-test-utils-parent/flink-test-utils-junit/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-test-utils-parent/flink-clients-test-utils/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-datastream-api/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-heavy-deployment-stress-test/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-libraries/flink-state-processing-api/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-plugins-test/another-dummy-fs/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-queryable-state/flink-queryable-state-client-java/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-filesystems/flink-oss-fs-hadoop/pom.xml
+  h_8c0ffb5cf0720e 24
+flink-end-to-end-tests/flink-netty-shuffle-memory-control-test/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-sql-jdbc-driver/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-parent-child-classloading-test-program/pom.xml
+  h_8c0ffb5cf0720e 32
+flink-walkthroughs/flink-walkthrough-common/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-table/flink-table-test-utils/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-datastream/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-connectors/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-examples/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-end-to-end-tests/flink-sql-client-test/pom.xml
+  h_8c0ffb5cf0720e 25
+flink-external-resources/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-metrics/flink-metrics-datadog/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-core/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-connectors/flink-connector-datagen/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-test-utils-parent/flink-table-filesystem-test-utils/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-tests/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-connectors/flink-hadoop-compatibility/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-dist/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-rpc/flink-rpc-akka/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-fs-tests/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-quickstart/flink-quickstart-java/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-end-to-end-tests/flink-python-test/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-rpc/flink-rpc-core/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-table-api-scala/pom.xml
+  h_8c0ffb5cf0720e 26
+tools/ci/flink-ci-tools/pom.xml
+  h_8c0ffb5cf0720e 28,33
+flink-connectors/flink-connector-files/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-runtime/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-rpc/pom.xml
+  h_8c0ffb5cf0720e 28
+pom.xml
+  h_8c0ffb5cf0720e 31
+flink-tests-java17/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-walkthroughs/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-formats/flink-sql-orc/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-end-to-end-tests/flink-end-to-end-tests-sql/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-end-to-end-tests/flink-quickstart-test/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-dist-scala/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-examples/flink-examples-build-helper/flink-examples-streaming-state-machine/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-formats/flink-orc/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-state-backends/flink-statebackend-rocksdb/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-formats/flink-compress/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-libraries/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-dstl/flink-dstl-dfs/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-filesystems/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-streaming-java/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-table-common/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-architecture-tests/flink-architecture-tests-production/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-formats/flink-hermes/pom.xml
+  h_8c0ffb5cf0720e 29,112
+flink-filesystems/flink-s3-fs-hadoop/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-end-to-end-tests/flink-distributed-cache-via-blob-test/pom.xml
+  h_8c0ffb5cf0720e 27,46
+flink-formats/flink-avro-confluent-registry/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-test-utils-parent/flink-test-utils/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-examples/flink-examples-streaming/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-libraries/flink-cep/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-examples/flink-examples-build-helper/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-table/flink-sql-parser/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-test-utils-parent/flink-migration-test-utils/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-table-runtime/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-formats/flink-parquet/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-formats/flink-sql-hermes/pom.xml
+  h_8c0ffb5cf0720e 8
+flink-examples/flink-examples-table/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-external-resources/flink-external-resource-gpu/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-end-to-end-tests/flink-stream-stateful-job-upgrade-test/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-architecture-tests/flink-architecture-tests-base/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-table/flink-sql-gateway-api/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-local-recovery-and-allocation-test/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-table/flink-table-calcite-bridge/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-queryable-state/flink-queryable-state-runtime/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-metrics/flink-metrics-prometheus/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-models/flink-model-openai/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-formats/flink-format-common/pom.xml
+  h_8c0ffb5cf0720e 25
+flink-formats/flink-orc-nohive/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-kubernetes/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-metrics/flink-metrics-dropwizard/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-docs/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-metrics/flink-metrics-otel/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-metrics/flink-metrics-core/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-yarn/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-state-backends/flink-statebackend-forst/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-metrics/flink-metrics-jmx/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-container/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-end-to-end-tests/flink-confluent-schema-registry/pom.xml
+  h_8c0ffb5cf0720e 25
+flink-filesystems/flink-s3-fs-base/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-table/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-state-backends/flink-statebackend-common/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-table/flink-table-planner/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-formats/flink-hadoop-bulk/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-state-backends/flink-statebackend-changelog/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-end-to-end-tests/flink-tpcds-test/pom.xml
+  h_8c0ffb5cf0720e 24
+flink-metrics/flink-metrics-graphite/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-formats/flink-json/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-formats/flink-csv/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-runtime-web/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-filesystems/flink-hadoop-fs/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-formats/flink-protobuf/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-end-to-end-tests-restclient/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-end-to-end-tests/flink-quickstart-test-dummy-dependency/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-end-to-end-tests/flink-plugins-test/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-sql-gateway/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-annotations/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-end-to-end-tests/flink-datastream-allround-test/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-core-api/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-table-api-scala-bridge/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-python/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-architecture-tests/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-failure-enricher-test/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-table/flink-table-api-java-bridge/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-end-to-end-tests/flink-stream-sql-test/pom.xml
+  h_8c0ffb5cf0720e 27
+flink-end-to-end-tests/flink-queryable-state-test/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-quickstart/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-connectors/flink-file-sink-common/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-end-to-end-tests/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-table/flink-sql-client/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-metrics/flink-metrics-slf4j/pom.xml
+  h_8c0ffb5cf0720e 28
+flink-end-to-end-tests/flink-end-to-end-tests-jdbc-driver/pom.xml
+  h_8c0ffb5cf0720e 29
+flink-end-to-end-tests/flink-rocksdb-state-memory-control-test/pom.xml
+  h_8c0ffb5cf0720e 26
+flink-dstl/pom.xml
+  h_8c0ffb5cf0720e 30
+flink-table/flink-table-planner-loader-bundle/pom.xml
+  h_8c0ffb5cf0720e 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.51-trip",
+  "base_commit_sha": "689c028fa38de6f0608c27884e194f0b997b96ee",
+  "prompts": {},
+  "humans": {
+    "h_8c0ffb5cf0720e": {
+      "author": "Yu Hao <hao_y@trip.com>"
+    }
+  }
+}
