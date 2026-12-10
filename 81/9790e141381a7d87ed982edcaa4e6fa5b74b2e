@@ -1,0 +1,32 @@
+flink-connectors/flink-connector-base/src/test/java/org/apache/flink/connector/base/source/hybrid/HybridSourceReaderTest.java
+  s_11d3b2966c9a74::t_f494162043a744 328-329
+  s_11d3b2966c9a74::t_04cf22a5a7a741 286-320,322-327,330-333
+  s_11d3b2966c9a74::t_6b6b929ad5551a 41,321
+  s_0f686a81b0205a::t_c8940e0094a6b6 285
+flink-connectors/flink-connector-base/src/main/java/org/apache/flink/connector/base/source/hybrid/HybridSourceReader.java
+  s_11d3b2966c9a74::t_8a6e9056a5ff50 114-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "819790e141381a7d87ed982edcaa4e6fa5b74b2e",
+  "prompts": {},
+  "sessions": {
+    "s_0f686a81b0205a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73c174b5-b78a-43a3-b5d5-16c7583429c2",
+        "model": "kiro/claude-opus-5.5"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    },
+    "s_11d3b2966c9a74": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c221b3c9-fb8c-4173-bc37-a532d94ec52a",
+        "model": "kr-claude-opus-5.5"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
