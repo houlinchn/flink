@@ -1,0 +1,21 @@
+flink-connectors/flink-connector-base/src/main/java/org/apache/flink/connector/base/source/hybrid/HybridSourceSplitEnumerator.java
+  s_11d3b2966c9a74::t_ae1b222a578ca2 144-148
+flink-connectors/flink-connector-base/src/test/java/org/apache/flink/connector/base/source/hybrid/HybridSourceSplitEnumeratorTest.java
+  s_11d3b2966c9a74::t_5ebbdde89ded7a 347-403
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "a40f9d8c3f5bf717e7beafccf12e9c800ec6db62",
+  "prompts": {},
+  "sessions": {
+    "s_11d3b2966c9a74": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c221b3c9-fb8c-4173-bc37-a532d94ec52a",
+        "model": "kr-claude-opus-5.5"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
